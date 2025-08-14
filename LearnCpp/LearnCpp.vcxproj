@@ -127,7 +127,20 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="Ascii.cpp" />
+    <ClCompile Include="ATM.cpp" />
+    <ClCompile Include="BmiCalculator.cpp" />
+    <ClCompile Include="DrawRectangle.cpp" />
+    <ClCompile Include="DrawTriangle.cpp" />
+    <ClCompile Include="Functions.cpp" />
+    <ClCompile Include="OOP.cpp" />
+    <ClCompile Include="SwappingValues.cpp" />
+    <ClCompile Include="DataTypeOverflow.cpp" />
+    <ClCompile Include="DataTypes.cpp" />
     <ClCompile Include="LearnCpp.cpp" />
+    <ClCompile Include="Templates.cpp" />
+    <ClCompile Include="Ternary.cpp" />
+    <ClCompile Include="Variables.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
